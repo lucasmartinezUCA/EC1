@@ -376,6 +376,14 @@ body{background:transparent}
 #u3d-lab-section .db-plan small{display:block;font-size:.66rem;color:#677884;text-transform:uppercase;letter-spacing:.05em}
 #u3d-lab-section .db-plan b{font-size:.8rem;color:#092f49}
 @container (max-width:640px){#u3d-lab-section .db-plan{grid-template-columns:1fr}}
+/* notebook fills the available screen */
+#u3d-lab-section .device[data-device=notebook]{display:flex!important;flex-direction:column}
+#u3d-lab-section .device[data-device=notebook] .device-frame{flex:1 0 auto;display:flex;flex-direction:column;width:100%;max-width:1240px!important;margin:0 auto}
+#u3d-lab-section .device[data-device=notebook] .device-content{flex:1 0 auto;display:flex;width:100%}
+#u3d-lab-section .device[data-device=notebook] .nb-spread{flex:1;width:100%}
+#u3d-lab-section .device[data-device=notebook] .nb-spread .nb-write{min-height:calc(var(--rule)*7)}
+#u3d-lab-section .u3d-fs-on .device[data-device=notebook] .nb-spread{--rule:34px;font-size:1.22rem}
+#u3d-lab-section .u3d-fs-on .device[data-device=notebook] .nb-page{font-size:1.22rem}
 </style>
 </head>
 <body>
